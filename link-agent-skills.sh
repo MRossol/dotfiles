@@ -34,7 +34,7 @@ under_claude() {
 our_claude_symlink() {
   local dest=$1
   [[ -L "$dest" ]] || return 1
-  under_claude "$(readlink "$dest")"
+  under_claude "$dest"
 }
 
 emit() {
